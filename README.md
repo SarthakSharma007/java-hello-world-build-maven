@@ -56,3 +56,4 @@ Read and debug Jenkins console output to troubleshoot issues.
 
 This forms a foundational understanding of how CI/CD pipelines are initiated.
 
+![jenkins build](Screenshot 2025-08-15 195331.png)
